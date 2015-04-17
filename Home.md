@@ -11,3 +11,4 @@ The codes build a mex function to acquire and save the raw sensor data from Thal
 - isUnlocked
 
  
+* Developer; Ali BOYALI, Naohisa Hashimoto
